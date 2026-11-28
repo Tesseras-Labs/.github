@@ -28,7 +28,3 @@ This organization is intended to become a landing place for:
 - Public artifacts that strengthen transparent market infrastructure
 
 If you are exploring collaboration with Tesseras Labs, we welcome direct outreach.
-
-## Additional Context
-- [Corporation Overview](../CORPORATION.md)
-- [Founder Principles](../FOUNDER.md)
